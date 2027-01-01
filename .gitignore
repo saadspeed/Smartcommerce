@@ -1,0 +1,44 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Database
+*.db
+*.sqlite3
+
+# Frontend
+node_modules/
+dist/
+.vite/
+
+# Airflow
+airflow/logs/
+*.log
+
+# Generated data
+backend/data/
+backend/exports/
+
+# IDE
+.idea/
+.vscode/
+
+# Temporary files
+structure_projet.txt
+
+# Duplicate project
+SmartCommerce_Web_Platform_Update/
+
+verification_securite.txt
+
+verification_securite_2.txt
+
+115fd0e2-74e4-4bcc-863f-16ef1e6f1b17.png
+ChatGPT Image 20 juin 2026, 14_20_49.png

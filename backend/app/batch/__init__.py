@@ -1,0 +1,1 @@
+# Package des jobs batch SmartCommerce.
